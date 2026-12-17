@@ -1,14 +1,14 @@
 {
-  "juliangarnier/anime": 75931,
-  "motiondivision/motion": 36713,
-  "formkit/auto-animate": 14009,
-  "mrdoob/three.js": 121340,
+  "juliangarnier/anime": 75974,
+  "motiondivision/motion": 36765,
+  "formkit/auto-animate": 14015,
+  "mrdoob/three.js": 121408,
   "pocketbase/pocketbase": 61538,
-  "supabase/supabase": 116026,
-  "danny-avila/LibreChat": 48268,
-  "lobehub/lobe-chat": 86708,
-  "ollama/ollama": 190338,
-  "strapi/strapi": 73630,
-  "umami-software/umami": 40839,
-  "excalidraw/excalidraw": 137515
+  "supabase/supabase": 116048,
+  "danny-avila/LibreChat": 48287,
+  "lobehub/lobe-chat": 86722,
+  "ollama/ollama": 190397,
+  "strapi/strapi": 73629,
+  "umami-software/umami": 40854,
+  "excalidraw/excalidraw": 137552
 }
